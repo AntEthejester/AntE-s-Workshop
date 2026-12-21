@@ -1,0 +1,104 @@
+@font-face {
+    font-family: 'OldRobloxFont-Regular';
+    src: url('OldRobloxFont-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'OldRobloxFont-Regular', Arial, sans-serif;
+    background-image: url('Chalkboard.avif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-attachment: fixed;
+}
+
+p,
+h1,
+button,
+button1 {
+    font-family: 'OldRobloxFont-Regular', Arial, sans-serif;
+    color:#ffffff;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 44px;
+    margin-bottom: 20px;
+    font-family: 'OldRobloxFont-Regular', Arial, sans-serif;
+}
+button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    margin: 10px auto;
+    padding: 12px 18px;
+    font-size: 16px;
+    color: white;
+    background-color: #005ccc;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.button-image {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+button1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    margin: 10px auto;
+    padding: 12px 18px;
+    font-size: 16px;
+    background-color: #005ccc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+        transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.button-image1 {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+button2 {
+    display: flex;
+    width: fit-content;
+    margin: 10px auto;
+    padding: 25px 25px;
+    font-size: 16px;
+    background-color: #007acc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    align-items: center;
+        transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #005999;
+    transform: scale(1.05);
+}
+
+button1:hover {
+    background-color: #005999;
+    transform: scale(1.05);
+}
